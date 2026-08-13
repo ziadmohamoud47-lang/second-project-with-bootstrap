@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Courier New", Courier, monospace;
+}
+
+nav {
+  z-index: 2;
+}
+
+nav a {
+  width: 30%;
+}
+
+img {
+  width: 20%;
+}
+
+@media (max-width: 991px) {
+  nav a {
+    width: 25%;
+  }
+  img {
+    width: 100%;
+  }
+}
+
+/* start with header home section */
+
+.header-home {
+  background: url(../img/download.jpg);
+  background-size: cover;
+  background-position: top center;
+  height: 600p;
+  z-index: 1;
+}
+
+.advice p {
+    background-color: #59a18a;
+    padding: 30px;
+    width: 80%;
+    margin: auto;
+    margin-top: 32%;
+    margin-bottom: 150px;
+    border-radius: 40px;
+    letter-spacing: 1px;
+    line-height: 2;
+    font-size: 25px;
+}
+
+@media (min-width: 767px) and (max-width: 991px) {
+  .header-home {
+    height: 450px;
+  }
+  .header-home .advice p {
+    width: 250px;
+    margin: 0;
+    margin-top: 100px;
+    margin-left: 80px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 575px) {
+  .header-home {
+    background-position: right;
+  }
+}
+
+/* end with header home section */
+
+
+
+/* start with main home section */
+.main-home {
+  margin: 20px 0;
+}
+
+.main-home h2 {
+  text-align: center;
+  color: #54848c;
+  margin: 10px 0;
+}
+
+.main-home hr {
+  background-color: #ea9943;
+  height: 3px;
+  width: 32%;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+/* end with main section home */
+
+
+
+/* start with content section home */
+
+.content-home {
+  background-image: url(../img/Path\ 62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
+  background-size: cover;
+  height: 750px;
+  padding-top: 100px;
+}
+
+.content-home h5 {
+  color: #54848c;
+}
+
+@media (max-width: 991px) {
+  .content-home {
+    height: fit-content;
+    padding-bottom: 50px;
+  }
+}
+
+/* end with content section home */
+
+/* start with footer home section */
+
+.footer-home {
+  background-color: #0f7b65;
+  margin-top: 20px;
+  height: 400px;
+  border-radius: 120px 120px 0 0;
+}
+
+.footer-home a {
+  display: block;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.footer-home .frist-word {
+  color: #e48d7f;
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 991px) {
+  .footer-home {
+    height: fit-content;
+    border-radius: 60px 60px 0 0;
+  }
+  .footer-home p {
+    text-align: center;
+  }
+  .footer-home .frist-word {
+    text-align: center;
+  }
+  .footer-home a {
+    text-align: center;
+  }
+}
+
+/* end with footer home section */
